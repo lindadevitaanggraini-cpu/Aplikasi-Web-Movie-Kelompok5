@@ -20,3 +20,4 @@
 
   **4.  Melihat Informasi Aplikasi**
   Klik menu About (about.html) pada navigasi untuk melihat informasi mengenai aplikasi web ini beserta profil tim pengembang (Kelompok 5).
+Kelompok 5
